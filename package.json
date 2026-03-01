@@ -1,0 +1,38 @@
+{
+  "name": "perlinnoise",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "tsup": {
+    "entry": [
+      "src/index.ts"
+    ],
+    "splitting": false,
+    "clean": true,
+    "minify": true,
+    "dts": true,
+    "format": [
+      "iife"
+    ],
+    "target": "es2022",
+    "globalName": "perlinnoise",
+    "platform": "browser",
+    "treeshake": true
+  },
+  "dependencies": {
+    "alea": "^1.0.1",
+    "geometry": "github:luke-hoffmann/geometry"
+  }
+}
